@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://lijujohann-ship-it.github.io/local-house-restaurant/sitemap.xml
