@@ -481,7 +481,7 @@
 
       if (method === 'email') {
         var subject = 'Table reservation request - ' + name;
-        var mailto = 'mailto:info@localhouserestaurant.com?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message);
+        var mailto = 'mailto:?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(message);
         showStatus('Opening your email app with your request.', 'If nothing opens, tap here to email us.', mailto, false);
         window.location.href = mailto;
       } else {
