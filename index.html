@@ -1,0 +1,847 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Local House Restaurant | Emirati Cuisine in Al Fahidi, Dubai</title>
+  <meta name="description" content="Local House Restaurant in Al Fahidi, Dubai. Emirati cuisine, camel burgers, charcoal grill and warm hospitality. Explore the menu, food gallery, guest reviews and request a table.">
+  <meta name="theme-color" content="#1d120d">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/CormorantGaramond-500.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/Jost-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" as="image" href="assets/images/optimized/hero-burger.webp" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.add('js');</script>
+</head>
+<body id="top">
+
+  <!-- Icon sprite -->
+  <svg class="svg-sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+    <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-up" viewBox="0 0 24 24"><path d="M12 20V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-arrow-up-right" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M21 16.9v2.6a1.7 1.7 0 0 1-1.9 1.7 17 17 0 0 1-7.4-2.6 16.7 16.7 0 0 1-5.1-5.1A17 17 0 0 1 4 6.1 1.7 1.7 0 0 1 5.7 4.2h2.6a1.7 1.7 0 0 1 1.7 1.5c.1.9.3 1.7.6 2.5a1.7 1.7 0 0 1-.4 1.8L9.1 11.1a13.7 13.7 0 0 0 5.1 5.1l1.1-1.1a1.7 1.7 0 0 1 1.8-.4c.8.3 1.6.5 2.5.6a1.7 1.7 0 0 1 1.4 1.6Z"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10.5c0 5.6-8 11-8 11s-8-5.4-8-11a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10.5" r="2.8"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5.2l3.4 2"/></symbol>
+    <symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="m3.5 7 8.5 6 8.5-6"/></symbol>
+    <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r=".8" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="i-facebook" viewBox="0 0 24 24"><path d="M14.5 8.2h2.7V4.5h-2.9c-2.9 0-4.7 1.9-4.7 4.9v1.9H7v3.7h2.6V21h3.8v-6h2.9l.6-3.7h-3.5V9.7c0-1 .4-1.5 1.1-1.5Z"/></symbol>
+    <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M12 3.2a8.7 8.7 0 0 0-7.5 13.2L3.3 20.8l4.5-1.2A8.7 8.7 0 1 0 12 3.2Zm0 15.6a6.8 6.8 0 0 1-3.5-1l-.3-.2-2.7.7.7-2.6-.2-.3A6.8 6.8 0 1 1 12 18.8Zm3.8-5.1c-.2-.1-1.2-.6-1.4-.7s-.3-.1-.5.1-.5.7-.7.8-.3.2-.6.1a5.6 5.6 0 0 1-2.7-2.4c-.2-.3 0-.4.1-.6l.4-.5c.1-.2.2-.3.3-.5s0-.4 0-.5-.5-1.3-.7-1.8-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1 5.1 5.1 0 0 0 1.1 2.7 10.4 10.4 0 0 0 4 3.6 4.7 4.7 0 0 0 2.9.5 2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c-.1-.1-.2-.2-.4-.3Z"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-chevron-left" viewBox="0 0 24 24"><path d="m14.5 5-7 7 7 7"/></symbol>
+    <symbol id="i-chevron-right" viewBox="0 0 24 24"><path d="m9.5 5 7 7-7 7"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M9 4H4v5M15 4h5v5M9 20H4v-5M15 20h5v-5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2.6 2.9 5.9 6.5.9-4.7 4.6 1.1 6.5-5.8-3-5.8 3 1.1-6.5L2.6 9.4l6.5-.9L12 2.6Z"/></symbol>
+    <symbol id="i-quote" viewBox="0 0 32 32"><path d="M13.4 7.2C8.6 9.2 5.6 12.9 5.6 18.2c0 3.8 2.2 6.2 5.3 6.2 2.8 0 4.8-2 4.8-4.7 0-2.6-1.7-4.3-4.1-4.5.3-2 1.9-3.5 4.2-4.5l-2.4-3.5Zm12.5 0c-4.8 2-7.8 5.7-7.8 11 0 3.8 2.2 6.2 5.3 6.2 2.8 0 4.8-2 4.8-4.7 0-2.6-1.7-4.3-4.1-4.5.3-2 1.9-3.5 4.2-4.5l-2.4-3.5Z"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- Fixed top: announcement bar, header, mobile menu -->
+  <div class="site-top" id="siteTop">
+    <div class="announce">
+      <div class="container announce-inner">
+        <span class="announce-item"><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>Al Fahidi Historical Neighbourhood, Dubai</span>
+        <span class="announce-item"><span class="pulse-dot" aria-hidden="true"></span>Open daily &middot; 8:00 AM &ndash; 11:00 PM (website) &middot; 8:00 AM &ndash; 10:00 PM (Google)</span>
+      </div>
+    </div>
+
+    <header class="header" id="header">
+      <div class="container header-inner">
+        <a href="#top" class="brand" aria-label="Local House Restaurant — back to top">
+          <svg class="brand-mark" viewBox="0 0 40 46" aria-hidden="true">
+            <path d="M20 2 35.5 8.8v14.7c0 9.6-6.2 16.7-15.5 21.5C10.7 40.2 4.5 33.1 4.5 23.5V8.8L20 2Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+            <rect x="13" y="15" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.1"/>
+            <rect x="13" y="15" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.1" transform="rotate(45 20 22)"/>
+            <circle cx="20" cy="22" r="2.2" fill="currentColor"/>
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Local House</span>
+            <span class="brand-sub">Restaurant &middot; Al Fahidi</span>
+          </span>
+        </a>
+
+        <nav class="nav-desktop" aria-label="Primary navigation">
+          <a href="#story" class="nav-link">Our Story</a>
+          <a href="#menu" class="nav-link">Menu</a>
+          <a href="#gallery" class="nav-link">Gallery</a>
+          <a href="#reviews" class="nav-link">Reviews</a>
+          <a href="#visit" class="nav-link">Visit</a>
+          <a href="#reserve" class="btn btn-gold btn-sm nav-cta">Reserve</a>
+        </nav>
+
+        <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="mobileMenu" aria-label="Open menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Mobile navigation">
+        <a href="#top"><span class="m-no">01</span>Home</a>
+        <a href="#story"><span class="m-no">02</span>Our Story</a>
+        <a href="#menu"><span class="m-no">03</span>Menu</a>
+        <a href="#gallery"><span class="m-no">04</span>Gallery</a>
+        <a href="#reviews"><span class="m-no">05</span>Reviews</a>
+        <a href="#visit"><span class="m-no">06</span>Visit</a>
+      </nav>
+      <div class="mobile-menu-foot">
+        <a href="#reserve" class="btn btn-gold btn-block">Reserve a table <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+        <div class="mobile-menu-info">
+          <a href="tel:+971506523032"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>+971 50 652 3032</a>
+          <span><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>Open daily &middot; 8:00 AM &ndash; 11:00 PM (website)</span>
+          <span><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>Open daily &middot; 8:00 AM &ndash; 10:00 PM (Google)</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- Hero -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img src="assets/images/optimized/hero-burger.webp" alt="" width="1642" height="957" fetchpriority="high" decoding="async">
+      </div>
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="container hero-inner">
+        <div class="hero-content">
+          <p class="eyebrow eyebrow-light hero-anim" style="--d:.15s">Emirati cuisine in the heart of Al Fahidi</p>
+          <h1 id="hero-title" class="hero-anim" style="--d:.28s">
+            <span>The soul of</span>
+            <em>Emirati cuisine,</em>
+            <span>served in Old Dubai.</span>
+          </h1>
+          <p class="hero-lead hero-anim" style="--d:.42s">Welcome to Local House, a joyous eatery inspired by the spirit and culture of Emirati cuisine, tucked inside the historic lanes of Al Fahidi.</p>
+          <div class="hero-actions hero-anim" style="--d:.56s">
+            <a href="#reserve" class="btn btn-gold">Reserve a table <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+            <a href="#menu" class="btn btn-ghost-light">Explore the menu</a>
+          </div>
+          <div class="hero-proof hero-anim" style="--d:.7s">
+            <a class="hero-rating" href="https://www.google.com/maps/place/?q=place_id:ChIJFQ493ThDXz4R5ogQVFpPIf4" target="_blank" rel="noopener noreferrer" aria-label="Rated 4.5 out of 5 from 1,260 Google reviews">
+              <span class="stars" aria-hidden="true">★★★★★</span>
+              <span><strong>4.5</strong> &middot; 1,260 Google reviews</span>
+            </a>
+            <span class="hero-divider" aria-hidden="true"></span>
+            <span class="hero-badge">Home of the UAE&rsquo;s first camel burger</span>
+          </div>
+        </div>
+      </div>
+      <div class="container hero-foot" aria-hidden="true">
+        <span>Al Fahidi &middot; Bur Dubai &middot; United Arab Emirates</span>
+        <span class="scroll-cue"><span class="scroll-line"></span>Scroll to discover</span>
+      </div>
+      <span class="hero-side" aria-hidden="true">Al Fahidi &middot; Dubai &middot; Since 1997</span>
+    </section>
+
+    <!-- Story -->
+    <section class="section story bg-pattern" id="story" aria-labelledby="story-title">
+      <div class="container story-grid">
+        <div class="story-visual reveal">
+          <span class="story-outline" aria-hidden="true"></span>
+          <figure class="story-main">
+            <img src="assets/images/optimized/interior.webp" alt="The colourful courtyard dining area at Local House Restaurant" width="1600" height="1011" loading="lazy" decoding="async">
+          </figure>
+          <figure class="story-small">
+            <img src="assets/images/optimized/storefront.webp" alt="Black and white photograph of the Local House Restaurant entrance in Al Fahidi" width="1000" height="632" loading="lazy" decoding="async">
+          </figure>
+          <div class="story-seal" aria-hidden="true">
+            <svg viewBox="0 0 140 140">
+              <defs><path id="sealPath" d="M70,70 m-53,0 a53,53 0 1,1 106,0 a53,53 0 1,1 -106,0"/></defs>
+              <text><textPath href="#sealPath" startOffset="0">LOCAL HOUSE &middot; DUBAI &middot; SINCE 1997 &middot; </textPath></text>
+              <g transform="translate(70 70)" fill="none" stroke="#9a6d2f" stroke-width="1.4">
+                <rect x="-17" y="-17" width="34" height="34"/>
+                <rect x="-17" y="-17" width="34" height="34" transform="rotate(45)"/>
+                <circle r="4" fill="#9a6d2f" stroke="none"/>
+              </g>
+            </svg>
+          </div>
+        </div>
+
+        <div class="story-copy">
+          <p class="eyebrow reveal">Our Story</p>
+          <h2 class="section-title reveal" id="story-title" style="--delay:.06s">A house that holds the <em>memory of the land.</em></h2>
+          <p class="story-lead reveal" style="--delay:.12s">Welcome to Local House &mdash; a joyous eatery inspired by the spirit and culture of Emirati cuisine.</p>
+          <p class="reveal" style="--delay:.18s">Inspired by the rich traditions handed down from generation to generation, Local House stays true to its Emirati roots. Its ambience recalls the memories of the land, and its flavours bring the history of the country to the table.</p>
+          <p class="reveal" style="--delay:.22s">From slow-cooked camel specialities to breakfast spreads and charcoal-grilled favourites, every plate is an invitation to indulge in genuine Emirati food.</p>
+
+          <div class="story-stats reveal" style="--delay:.26s">
+            <div class="stat">
+              <span class="stat-num" data-count="4.5" data-decimals="1">4.5</span>
+              <span class="stat-label">Google rating</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num" data-count="1260">1,260</span>
+              <span class="stat-label">Guest reviews</span>
+            </div>
+            <div class="stat">
+              <span class="stat-num">1997</span>
+              <span class="stat-label">Serving since</span>
+            </div>
+          </div>
+
+          <div class="reveal" style="--delay:.3s">
+            <a href="#menu" class="link-arrow">Explore the menu <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Ticker -->
+    <div class="ticker" aria-hidden="true">
+      <div class="ticker-track">
+        <div class="ticker-group">
+          <span>Camel Burger</span><i>&#10022;</i><span>Authentic Emirati Breakfast</span><i>&#10022;</i><span>Charcoal Live Grill</span><i>&#10022;</i><span>Camel Biryani</span><i>&#10022;</i><span>Gahwa</span><i>&#10022;</i><span>Luqaimat</span><i>&#10022;</i><span>Al Fahidi, Dubai</span><i>&#10022;</i>
+        </div>
+        <div class="ticker-group">
+          <span>Camel Burger</span><i>&#10022;</i><span>Authentic Emirati Breakfast</span><i>&#10022;</i><span>Charcoal Live Grill</span><i>&#10022;</i><span>Camel Biryani</span><i>&#10022;</i><span>Gahwa</span><i>&#10022;</i><span>Luqaimat</span><i>&#10022;</i><span>Al Fahidi, Dubai</span><i>&#10022;</i>
+        </div>
+      </div>
+    </div>
+
+    <!-- Signature specials -->
+    <section class="section specials bg-pattern" id="specials" aria-labelledby="specials-title">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <div>
+            <p class="eyebrow reveal">From Our Kitchen</p>
+            <h2 class="section-title reveal" id="specials-title" style="--delay:.06s">Signatures <em>worth the visit.</em></h2>
+          </div>
+          <div class="head-aside reveal" style="--delay:.12s">
+            <p>From our first-in-the-UAE camel burger to slow-cooked biryani and breakfast spreads, these are the plates our guests come back for.</p>
+            <a href="#menu" class="link-arrow">View the full menu <svg class="icon" aria-hidden="true"><use href="#i-arrow"></use></svg></a>
+          </div>
+        </div>
+
+        <div class="special-grid">
+          <article class="special-card reveal" style="--delay:.04s">
+            <div class="special-media"><img src="assets/images/optimized/camel-burger.webp" alt="Camel burger with cheese, fried egg, lettuce and tomato" width="1200" height="699" loading="lazy" decoding="async"></div>
+            <span class="special-shade" aria-hidden="true"></span>
+            <span class="special-no" aria-hidden="true">01</span>
+            <span class="special-tag">House signature</span>
+            <div class="special-body">
+              <h3>Camel Burger</h3>
+              <p>Big burger with fries</p>
+              <div class="special-price"><small>AED</small> 64</div>
+            </div>
+          </article>
+
+          <article class="special-card reveal" style="--delay:.1s">
+            <div class="special-media"><img src="assets/images/optimized/breakfast.webp" alt="Emirati breakfast spread with eggs, hummus, foul, olives and bread" width="1400" height="816" loading="lazy" decoding="async"></div>
+            <span class="special-shade" aria-hidden="true"></span>
+            <span class="special-no" aria-hidden="true">02</span>
+            <span class="special-tag">Breakfast</span>
+            <div class="special-body">
+              <h3>Breakfast Tray</h3>
+              <p>Authentic Emirati breakfast</p>
+              <div class="special-price"><small>AED</small> 79 <span class="slash">/</span> 119</div>
+            </div>
+          </article>
+
+          <article class="special-card reveal" style="--delay:.16s">
+            <div class="special-media"><img src="assets/images/optimized/biryani.webp" alt="Plate of spiced biryani rice topped with meat and fried onions" width="1400" height="816" loading="lazy" decoding="async"></div>
+            <span class="special-shade" aria-hidden="true"></span>
+            <span class="special-no" aria-hidden="true">03</span>
+            <span class="special-tag">Camel meat</span>
+            <div class="special-body">
+              <h3>Camel Biryani</h3>
+              <p>Fragrant rice with slow-cooked camel</p>
+              <div class="special-price"><small>AED</small> 64</div>
+            </div>
+          </article>
+
+          <article class="special-card reveal" style="--delay:.22s">
+            <div class="special-media"><img src="assets/images/optimized/mixed-grill.webp" alt="Mixed grill platter with kebabs, lamb chops, fries and hummus" width="1400" height="816" loading="lazy" decoding="async"></div>
+            <span class="special-shade" aria-hidden="true"></span>
+            <span class="special-no" aria-hidden="true">04</span>
+            <span class="special-tag">Charcoal grill</span>
+            <div class="special-body">
+              <h3>Mix Grill</h3>
+              <p>From the charcoal live grill</p>
+              <div class="special-price"><small>AED</small> 119 <span class="slash">/</span> 185</div>
+            </div>
+          </article>
+        </div>
+        <p class="fine-print">Prices are in UAE dirhams (AED) and follow the restaurant&rsquo;s official menu.</p>
+      </div>
+    </section>
+
+    <!-- Menu -->
+    <section class="section menu" id="menu" aria-labelledby="menu-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow reveal">The Menu</p>
+          <h2 class="section-title reveal" id="menu-title" style="--delay:.06s">A table of <em>Emirati flavours.</em></h2>
+          <p class="section-intro reveal" style="--delay:.12s">From camel specialities and local dishes to charcoal grills, desserts and gahwa. Choose a category to explore the full menu.</p>
+        </div>
+
+        <div class="menu-layout">
+          <div class="menu-tabs reveal" role="tablist" aria-label="Menu categories" aria-orientation="vertical">
+            <button class="menu-tab" id="tab-camel" type="button" role="tab" aria-selected="true" aria-controls="panel-camel" tabindex="0" data-menu-tab="camel"><span class="tab-no">01</span>Camel Meat</button>
+            <button class="menu-tab" id="tab-local" type="button" role="tab" aria-selected="false" aria-controls="panel-local" tabindex="-1" data-menu-tab="local"><span class="tab-no">02</span>Local Dishes</button>
+            <button class="menu-tab" id="tab-grill" type="button" role="tab" aria-selected="false" aria-controls="panel-grill" tabindex="-1" data-menu-tab="grill"><span class="tab-no">03</span>Charcoal Live Grill</button>
+            <button class="menu-tab" id="tab-saloona" type="button" role="tab" aria-selected="false" aria-controls="panel-saloona" tabindex="-1" data-menu-tab="saloona"><span class="tab-no">04</span>Emirati Saloona</button>
+            <button class="menu-tab" id="tab-appetizers" type="button" role="tab" aria-selected="false" aria-controls="panel-appetizers" tabindex="-1" data-menu-tab="appetizers"><span class="tab-no">05</span>Appetizers</button>
+            <button class="menu-tab" id="tab-salads" type="button" role="tab" aria-selected="false" aria-controls="panel-salads" tabindex="-1" data-menu-tab="salads"><span class="tab-no">06</span>Salads</button>
+            <button class="menu-tab" id="tab-soups" type="button" role="tab" aria-selected="false" aria-controls="panel-soups" tabindex="-1" data-menu-tab="soups"><span class="tab-no">07</span>Soups</button>
+            <button class="menu-tab" id="tab-desserts" type="button" role="tab" aria-selected="false" aria-controls="panel-desserts" tabindex="-1" data-menu-tab="desserts"><span class="tab-no">08</span>Desserts</button>
+            <button class="menu-tab" id="tab-drinks" type="button" role="tab" aria-selected="false" aria-controls="panel-drinks" tabindex="-1" data-menu-tab="drinks"><span class="tab-no">09</span>Hot Drinks</button>
+          </div>
+
+          <div class="menu-panels reveal" style="--delay:.1s">
+            <!-- Camel Meat -->
+            <div class="menu-panel is-entering" id="panel-camel" role="tabpanel" aria-labelledby="tab-camel" data-menu-panel="camel" tabindex="0">
+              <div class="menu-panel-head"><h3>Camel Meat</h3><span class="menu-count">09 dishes</span></div>
+              <p class="menu-panel-desc">The house speciality, prepared nine ways.</p>
+              <div class="menu-list">
+                <div class="menu-item menu-item--featured" style="--i:0"><span class="menu-name">Camel Burger</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 64</span></div>
+                <div class="menu-item" style="--i:1"><span class="menu-name">Camel Steak</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 120</span></div>
+                <div class="menu-item" style="--i:2"><span class="menu-name">Camel Meat Regag</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 59</span></div>
+                <div class="menu-item" style="--i:3"><span class="menu-name">Camel Escalope</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 68</span></div>
+                <div class="menu-item" style="--i:4"><span class="menu-name">Camel Kebab</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 65</span></div>
+                <div class="menu-item" style="--i:5"><span class="menu-name">Camel Sultani</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 69</span></div>
+                <div class="menu-item" style="--i:6"><span class="menu-name">Camel Chops</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 135</span></div>
+                <div class="menu-item" style="--i:7"><span class="menu-name">Camel Saloona</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 74</span></div>
+                <div class="menu-item" style="--i:8"><span class="menu-name">Camel Biryani</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 64</span></div>
+              </div>
+            </div>
+
+            <!-- Local Dishes -->
+            <div class="menu-panel" id="panel-local" role="tabpanel" aria-labelledby="tab-local" data-menu-panel="local" tabindex="0" hidden>
+              <div class="menu-panel-head"><h3>Local Dishes</h3><span class="menu-count">10 dishes</span></div>
+              <p class="menu-panel-desc">Emirati comfort food, generous and full of spice.</p>
+              <div class="menu-list">
+                <div class="menu-item" style="--i:0"><span class="menu-name">Mandi Laham</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 74</span></div>
+                <div class="menu-item" style="--i:1"><span class="menu-name">Mandi Chicken</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 65</span></div>
+                <div class="menu-item" style="--i:2"><span class="menu-name">Biryani Laham</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 74</span></div>
+                <div class="menu-item" style="--i:3"><span class="menu-name">Biryani Chicken</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 65</span></div>
+                <div class="menu-item" style="--i:4"><span class="menu-name">Biryani Fish</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 86</span></div>
+                <div class="menu-item" style="--i:5"><span class="menu-name">Machboos Laham</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 74</span></div>
+                <div class="menu-item" style="--i:6"><span class="menu-name">Machboos Chicken</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 65</span></div>
+                <div class="menu-item" style="--i:7"><span class="menu-name">Machboos Fish</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 86</span></div>
+                <div class="menu-item" style="--i:8"><span class="menu-name">Harees</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 55</span></div>
+                <div class="menu-item" style="--i:9"><span class="menu-name">Samak Tanoor</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 82</span></div>
+              </div>
+            </div>
+
+            <!-- Charcoal Live Grill -->
+            <div class="menu-panel" id="panel-grill" role="tabpanel" aria-labelledby="tab-grill" data-menu-panel="grill" tabindex="0" hidden>
+              <div class="menu-panel-head"><h3>Charcoal Live Grill</h3><span class="menu-count">07 dishes</span></div>
+              <p class="menu-panel-desc">Kebabs, tikka and mixed grills, fresh from the charcoal.</p>
+              <div class="menu-list">
+                <div class="menu-item" style="--i:0"><span class="menu-name">Chicken with Bone</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 60 <span class="slash">/</span> 99</span></div>
+                <div class="menu-item" style="--i:1"><span class="menu-name">Boneless Chicken</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 69</span></div>
+                <div class="menu-item" style="--i:2"><span class="menu-name">Mix Grill</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 119 <span class="slash">/</span> 185</span></div>
+                <div class="menu-item" style="--i:3"><span class="menu-name">Lamb Chops</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 99</span></div>
+                <div class="menu-item" style="--i:4"><span class="menu-name">Kofta Kebab</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 69</span></div>
+                <div class="menu-item" style="--i:5"><span class="menu-name">Meat Tikka</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 73</span></div>
+                <div class="menu-item" style="--i:6"><span class="menu-name">Shish Tawook</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 65</span></div>
+              </div>
+            </div>
+
+            <!-- Emirati Saloona -->
+            <div class="menu-panel" id="panel-saloona" role="tabpanel" aria-labelledby="tab-saloona" data-menu-panel="saloona" tabindex="0" hidden>
+              <div class="menu-panel-head"><h3>Emirati Saloona</h3><span class="menu-count">05 dishes</span></div>
+              <p class="menu-panel-desc">Traditional Emirati stews, hearty and comforting.</p>
+              <div class="menu-list">
+                <div class="menu-item" style="--i:0"><span class="menu-name">Samak Saloona</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 68</span></div>
+                <div class="menu-item" style="--i:1"><span class="menu-name">Laham Saloona</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 74</span></div>
+                <div class="menu-item" style="--i:2"><span class="menu-name">White Rice</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 18</span></div>
+                <div class="menu-item" style="--i:3"><span class="menu-name">Chicken Saloona</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 65</span></div>
+                <div class="menu-item" style="--i:4"><span class="menu-name">Lentil Saloona</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 59</span></div>
+              </div>
+            </div>
+
+            <!-- Appetizers -->
+            <div class="menu-panel" id="panel-appetizers" role="tabpanel" aria-labelledby="tab-appetizers" data-menu-panel="appetizers" tabindex="0" hidden>
+              <div class="menu-panel-head"><h3>Appetizers</h3><span class="menu-count">12 dishes</span></div>
+              <p class="menu-panel-desc">Mezze and small plates, made to share.</p>
+              <div class="menu-list">
+                <div class="menu-item" style="--i:0"><span class="menu-name">Vine Leaves</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 35</span></div>
+                <div class="menu-item" style="--i:1"><span class="menu-name">Al-Raheb Salad</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 36</span></div>
+                <div class="menu-item" style="--i:2"><span class="menu-name">Mohamarah</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 33</span></div>
+                <div class="menu-item" style="--i:3"><span class="menu-name">Hummus Bieruity</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 38</span></div>
+                <div class="menu-item" style="--i:4"><span class="menu-name">Hummus</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 32</span></div>
+                <div class="menu-item" style="--i:5"><span class="menu-name">Moutabel</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 35</span></div>
+                <div class="menu-item" style="--i:6"><span class="menu-name">Cheese Rolls</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 31</span></div>
+                <div class="menu-item" style="--i:7"><span class="menu-name">Halloumi</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 32</span></div>
+                <div class="menu-item" style="--i:8"><span class="menu-name">Hummus (Meat, Camel Meat)</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 36</span></div>
+                <div class="menu-item" style="--i:9"><span class="menu-name">Spicy Potato</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 35</span></div>
+                <div class="menu-item" style="--i:10"><span class="menu-name">Fried Kibbeh</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 38</span></div>
+                <div class="menu-item" style="--i:11"><span class="menu-name">Chicken Liver</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 38</span></div>
+              </div>
+            </div>
+
+            <!-- Salads -->
+            <div class="menu-panel" id="panel-salads" role="tabpanel" aria-labelledby="tab-salads" data-menu-panel="salads" tabindex="0" hidden>
+              <div class="menu-panel-head"><h3>Salads</h3><span class="menu-count">06 dishes</span></div>
+              <p class="menu-panel-desc">Fresh, crisp and generously dressed.</p>
+              <div class="menu-list">
+                <div class="menu-item" style="--i:0"><span class="menu-name">Rocca Salad</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 34</span></div>
+                <div class="menu-item" style="--i:1"><span class="menu-name">Tabouleh</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 36</span></div>
+                <div class="menu-item" style="--i:2"><span class="menu-name">Oriental Salad</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 38</span></div>
+                <div class="menu-item" style="--i:3"><span class="menu-name">Caesar Salad</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 43</span></div>
+                <div class="menu-item" style="--i:4"><span class="menu-name">Fattoush Salad</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 36</span></div>
+                <div class="menu-item" style="--i:5"><span class="menu-name">Watermelon Salad</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 37</span></div>
+              </div>
+            </div>
+
+            <!-- Soups -->
+            <div class="menu-panel" id="panel-soups" role="tabpanel" aria-labelledby="tab-soups" data-menu-panel="soups" tabindex="0" hidden>
+              <div class="menu-panel-head"><h3>Soups</h3><span class="menu-count">05 dishes</span></div>
+              <p class="menu-panel-desc">Warm bowls to begin your meal.</p>
+              <div class="menu-list">
+                <div class="menu-item" style="--i:0"><span class="menu-name">Lentil Soup</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 24</span></div>
+                <div class="menu-item" style="--i:1"><span class="menu-name">Harira Camel</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 33</span></div>
+                <div class="menu-item" style="--i:2"><span class="menu-name">Chicken Soup</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 29</span></div>
+                <div class="menu-item" style="--i:3"><span class="menu-name">Mushroom Soup</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 24</span></div>
+                <div class="menu-item" style="--i:4"><span class="menu-name">Seafood Soup</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 36</span></div>
+              </div>
+            </div>
+
+            <!-- Desserts -->
+            <div class="menu-panel" id="panel-desserts" role="tabpanel" aria-labelledby="tab-desserts" data-menu-panel="desserts" tabindex="0" hidden>
+              <div class="menu-panel-head"><h3>Desserts</h3><span class="menu-count">06 dishes</span></div>
+              <p class="menu-panel-desc">A sweet finish, the Emirati way.</p>
+              <div class="menu-list">
+                <div class="menu-item" style="--i:0"><span class="menu-name">Kunafa</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 35</span></div>
+                <div class="menu-item" style="--i:1"><span class="menu-name">Othmaliya</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 45</span></div>
+                <div class="menu-item" style="--i:2"><span class="menu-name">Mahalbia</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 35</span></div>
+                <div class="menu-item" style="--i:3"><span class="menu-name">Luqaimat</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 35</span></div>
+                <div class="menu-item" style="--i:4"><span class="menu-name">Cream Caramel</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 35</span></div>
+                <div class="menu-item" style="--i:5"><span class="menu-name">Camel Ice Cream</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 38</span></div>
+              </div>
+            </div>
+
+            <!-- Hot Drinks -->
+            <div class="menu-panel" id="panel-drinks" role="tabpanel" aria-labelledby="tab-drinks" data-menu-panel="drinks" tabindex="0" hidden>
+              <div class="menu-panel-head"><h3>Hot Drinks</h3><span class="menu-count">11 drinks</span></div>
+              <p class="menu-panel-desc">Gahwa, karak and freshly brewed coffee.</p>
+              <div class="menu-list">
+                <div class="menu-item" style="--i:0"><span class="menu-name">American Coffee</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 21</span></div>
+                <div class="menu-item" style="--i:1"><span class="menu-name">Cappuccino</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 25</span></div>
+                <div class="menu-item" style="--i:2"><span class="menu-name">Hot Chocolate</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 28</span></div>
+                <div class="menu-item" style="--i:3"><span class="menu-name">Gahwa</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 28</span></div>
+                <div class="menu-item" style="--i:4"><span class="menu-name">Turkish Coffee</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 24</span></div>
+                <div class="menu-item" style="--i:5"><span class="menu-name">Espresso / Double</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 22 <span class="slash">/</span> 27</span></div>
+                <div class="menu-item" style="--i:6"><span class="menu-name">Affogato</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 31</span></div>
+                <div class="menu-item" style="--i:7"><span class="menu-name">Moroccan Tea</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 29</span></div>
+                <div class="menu-item" style="--i:8"><span class="menu-name">Karak Tea</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 24</span></div>
+                <div class="menu-item" style="--i:9"><span class="menu-name">Saffron Tea</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 21</span></div>
+                <div class="menu-item" style="--i:10"><span class="menu-name">Black Tea with Mint</span><span class="menu-dots" aria-hidden="true"></span><span class="menu-price"><small>AED</small> 18</span></div>
+              </div>
+            </div>
+          </div>
+
+          <aside class="menu-note reveal" style="--delay:.14s">
+            <h3>Good to know</h3>
+            <p>Prices are in UAE dirhams (AED) and follow the restaurant&rsquo;s official menu. Dishes and prices may change, so please confirm when ordering.</p>
+            <a href="tel:+971506523032">Call +971 50 652 3032</a>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section class="section section--dark gallery bg-pattern" id="gallery" aria-labelledby="gallery-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow eyebrow-light reveal">Food Gallery</p>
+          <h2 class="section-title reveal" id="gallery-title" style="--delay:.06s">A feast for the <em>eyes.</em></h2>
+          <p class="section-intro reveal" style="--delay:.12s">A closer look at the plates, the courtyard and the little details that make a meal at Local House memorable.</p>
+        </div>
+
+        <div class="gallery-filters reveal" role="group" aria-label="Filter gallery">
+          <button class="filter-btn is-active" type="button" data-filter="all" aria-pressed="true">All</button>
+          <button class="filter-btn" type="button" data-filter="kitchen" aria-pressed="false">From the Kitchen</button>
+          <button class="filter-btn" type="button" data-filter="house" aria-pressed="false">The House</button>
+        </div>
+
+        <div class="gallery-grid reveal" id="galleryGrid" style="--delay:.1s">
+          <button class="gallery-item ratio-tall" type="button" data-category="kitchen" data-title="Camel Burger" data-tag="From the Kitchen" aria-label="Open larger image: Camel Burger">
+            <img src="assets/images/optimized/camel-burger.webp" alt="Camel burger stacked with cheese, fried egg, lettuce and tomato" width="1200" height="699" loading="lazy" decoding="async">
+            <span class="gallery-caption"><span class="gallery-tag">From the Kitchen</span><span class="gallery-name">Camel Burger</span></span>
+            <span class="gallery-expand" aria-hidden="true"><svg class="icon"><use href="#i-expand"></use></svg></span>
+          </button>
+          <button class="gallery-item ratio-square" type="button" data-category="kitchen" data-title="Emirati Breakfast" data-tag="From the Kitchen" aria-label="Open larger image: Emirati Breakfast">
+            <img src="assets/images/optimized/breakfast.webp" alt="Emirati breakfast spread with eggs, hummus, foul, olives and bread" width="1400" height="816" loading="lazy" decoding="async">
+            <span class="gallery-caption"><span class="gallery-tag">From the Kitchen</span><span class="gallery-name">Emirati Breakfast</span></span>
+            <span class="gallery-expand" aria-hidden="true"><svg class="icon"><use href="#i-expand"></use></svg></span>
+          </button>
+          <button class="gallery-item ratio-wide" type="button" data-category="kitchen" data-title="Mixed Grill" data-tag="From the Kitchen" aria-label="Open larger image: Mixed Grill">
+            <img src="assets/images/optimized/mixed-grill.webp" alt="Mixed grill platter with kebabs, lamb chops, fries and hummus" width="1400" height="816" loading="lazy" decoding="async">
+            <span class="gallery-caption"><span class="gallery-tag">From the Kitchen</span><span class="gallery-name">Mixed Grill</span></span>
+            <span class="gallery-expand" aria-hidden="true"><svg class="icon"><use href="#i-expand"></use></svg></span>
+          </button>
+          <button class="gallery-item ratio-tall" type="button" data-category="house" data-title="The Courtyard" data-tag="The House" aria-label="Open larger image: The Courtyard">
+            <img src="assets/images/optimized/interior.webp" alt="Courtyard dining area at Local House with colourful cushions and hanging greenery" width="1600" height="1011" loading="lazy" decoding="async">
+            <span class="gallery-caption"><span class="gallery-tag">The House</span><span class="gallery-name">The Courtyard</span></span>
+            <span class="gallery-expand" aria-hidden="true"><svg class="icon"><use href="#i-expand"></use></svg></span>
+          </button>
+          <button class="gallery-item ratio-4-3" type="button" data-category="kitchen" data-title="Breakfast Spread" data-tag="From the Kitchen" aria-label="Open larger image: Breakfast Spread">
+            <img src="assets/images/optimized/breakfast-platter.webp" alt="Breakfast spread with minced meat, hummus, foul, olives and bread" width="1400" height="816" loading="lazy" decoding="async">
+            <span class="gallery-caption"><span class="gallery-tag">From the Kitchen</span><span class="gallery-name">Breakfast Spread</span></span>
+            <span class="gallery-expand" aria-hidden="true"><svg class="icon"><use href="#i-expand"></use></svg></span>
+          </button>
+          <button class="gallery-item ratio-square" type="button" data-category="kitchen" data-title="Camel Biryani" data-tag="From the Kitchen" aria-label="Open larger image: Camel Biryani">
+            <img src="assets/images/optimized/biryani.webp" alt="Plate of spiced rice topped with meat and fried onions" width="1400" height="816" loading="lazy" decoding="async">
+            <span class="gallery-caption"><span class="gallery-tag">From the Kitchen</span><span class="gallery-name">Camel Biryani</span></span>
+            <span class="gallery-expand" aria-hidden="true"><svg class="icon"><use href="#i-expand"></use></svg></span>
+          </button>
+          <button class="gallery-item ratio-tall-3" type="button" data-category="house" data-title="The Entrance" data-tag="The House" aria-label="Open larger image: The Entrance">
+            <img src="assets/images/optimized/storefront.webp" alt="Black and white photograph of the Local House Restaurant entrance" width="1000" height="632" loading="lazy" decoding="async">
+            <span class="gallery-caption"><span class="gallery-tag">The House</span><span class="gallery-name">The Entrance</span></span>
+            <span class="gallery-expand" aria-hidden="true"><svg class="icon"><use href="#i-expand"></use></svg></span>
+          </button>
+          <button class="gallery-item ratio-4-3" type="button" data-category="kitchen" data-title="Mezze &amp; Salads" data-tag="From the Kitchen" aria-label="Open larger image: Mezze and Salads">
+            <img src="assets/images/optimized/salad-spread.webp" alt="Bowls of fresh salad, tabbouleh and mezze on a wooden table" width="1400" height="884" loading="lazy" decoding="async">
+            <span class="gallery-caption"><span class="gallery-tag">From the Kitchen</span><span class="gallery-name">Mezze &amp; Salads</span></span>
+            <span class="gallery-expand" aria-hidden="true"><svg class="icon"><use href="#i-expand"></use></svg></span>
+          </button>
+          <button class="gallery-item ratio-4-3" type="button" data-category="kitchen" data-title="Steak with Peppers" data-tag="From the Kitchen" aria-label="Open larger image: Steak with Peppers">
+            <img src="assets/images/optimized/steak.webp" alt="Sliced steak with peppers served on a hot plate" width="1300" height="821" loading="lazy" decoding="async">
+            <span class="gallery-caption"><span class="gallery-tag">From the Kitchen</span><span class="gallery-name">Steak with Peppers</span></span>
+            <span class="gallery-expand" aria-hidden="true"><svg class="icon"><use href="#i-expand"></use></svg></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reviews -->
+    <section class="section reviews bg-pattern" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="reviews-head">
+          <div>
+            <p class="eyebrow reveal">Guest Stories</p>
+            <h2 class="section-title reveal" id="reviews-title" style="--delay:.06s">Loved by guests, <em>from near and far.</em></h2>
+          </div>
+          <div class="reviews-summary reveal" style="--delay:.12s">
+            <span class="score" aria-hidden="true">4.5</span>
+            <div>
+              <span class="stars" role="img" aria-label="Rated 4.5 out of 5">★★★★★</span>
+              <p><strong>1,260</strong> Google reviews</p>
+              <a href="https://www.google.com/maps/place/?q=place_id:ChIJFQ493ThDXz4R5ogQVFpPIf4" target="_blank" rel="noopener noreferrer">Read reviews on Google <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+            </div>
+          </div>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review-card reveal" style="--delay:.04s">
+            <div class="review-top">
+              <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+              <svg class="review-quote" aria-hidden="true"><use href="#i-quote"></use></svg>
+            </div>
+            <p class="review-text">&ldquo;The camel meat was slow-cooked to perfection, rendering it incredibly tender and juicy, while the biryani rice itself was aromatic, rich, and deeply infused with authentic traditional spices.&rdquo;</p>
+            <div class="review-author">
+              <span class="avatar" aria-hidden="true">AS</span>
+              <div><span class="review-name">Amaan Shaikh</span><span class="review-source">Google review</span></div>
+            </div>
+          </article>
+
+          <article class="review-card reveal" style="--delay:.1s">
+            <div class="review-top">
+              <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+              <svg class="review-quote" aria-hidden="true"><use href="#i-quote"></use></svg>
+            </div>
+            <p class="review-text">&ldquo;Came here with some coworkers and had an excellent time. The staff were friendly and attentive. The food and beverages were all very delicious and getting to try camel for the first time was a unique and fun experience for me!&rdquo;</p>
+            <div class="review-author">
+              <span class="avatar" aria-hidden="true">JS</span>
+              <div><span class="review-name">Jason Saler</span><span class="review-source">Google review</span></div>
+            </div>
+          </article>
+
+          <article class="review-card reveal" style="--delay:.16s">
+            <div class="review-top">
+              <span class="stars" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+              <svg class="review-quote" aria-hidden="true"><use href="#i-quote"></use></svg>
+            </div>
+            <p class="review-text">&ldquo;Flavorful camel dishes! Clean and cozy atmosphere. Must try for all travelers. &hellip; Kebab was superb!!!&rdquo;</p>
+            <div class="review-author">
+              <span class="avatar" aria-hidden="true">SJ</span>
+              <div><span class="review-name">sarah jeon</span><span class="review-source">Google review</span></div>
+            </div>
+          </article>
+        </div>
+        <p class="reviews-note">Review excerpts are shortened for length. Read the full reviews on Google.</p>
+      </div>
+    </section>
+
+    <!-- Reservation -->
+    <section class="section section--dark reserve" id="reserve" aria-labelledby="reserve-title">
+      <div class="reserve-bg" aria-hidden="true"><img src="assets/images/optimized/interior-wide.webp" alt="" width="1900" height="1200" loading="lazy" decoding="async"></div>
+      <div class="reserve-shade" aria-hidden="true"></div>
+      <div class="container reserve-grid">
+        <div class="reserve-copy">
+          <p class="eyebrow eyebrow-light reveal">Reservations</p>
+          <h2 class="section-title reveal" id="reserve-title" style="--delay:.06s">Your table <em>awaits.</em></h2>
+          <p class="lead reveal" style="--delay:.12s">Gather around the table at Local House. Share your preferred date and time and send your request straight to the restaurant.</p>
+
+          <div class="reserve-points reveal" style="--delay:.18s">
+            <span><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>Open daily &middot; 8:00 AM &ndash; 11:00 PM (website)</span>
+            <span><svg class="icon" aria-hidden="true"><use href="#i-clock"></use></svg>Open daily &middot; 8:00 AM &ndash; 10:00 PM (Google)</span>
+            <span><svg class="icon" aria-hidden="true"><use href="#i-pin"></use></svg>51, Al Fahidi Historical Neighbourhood, Bur Dubai</span>
+          </div>
+
+          <a class="reserve-call reveal" href="tel:+971506523032" style="--delay:.22s">
+            <span class="reserve-call-icon" aria-hidden="true"><svg class="icon"><use href="#i-phone"></use></svg></span>
+            <span><small>Prefer to call?</small><strong>+971 50 652 3032</strong></span>
+          </a>
+          <p class="reserve-help reveal" style="--delay:.26s">For same-day bookings or larger groups, please call us directly.</p>
+        </div>
+
+        <div class="reserve-card reveal" style="--delay:.14s">
+          <div class="form-head">
+            <span class="form-ornament" aria-hidden="true">&#10022;</span>
+            <h3>Request a table</h3>
+            <p>Fields marked * are required.</p>
+          </div>
+          <form id="reservationForm" class="reservation-form" method="post" action="#reserve">
+            <div class="form-grid">
+              <div class="field field--full">
+                <label for="resName">Full name *</label>
+                <input id="resName" name="name" type="text" autocomplete="name" placeholder="Your name" required>
+              </div>
+              <div class="field">
+                <label for="resPhone">Phone *</label>
+                <input id="resPhone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+971 50 000 0000" required>
+              </div>
+              <div class="field">
+                <label for="resEmail">Email</label>
+                <input id="resEmail" name="email" type="email" autocomplete="email" placeholder="you@example.com">
+              </div>
+              <div class="field">
+                <label for="resDate">Date *</label>
+                <input id="resDate" name="date" type="date" required>
+              </div>
+              <div class="field">
+                <label for="resTime">Time *</label>
+                <select id="resTime" name="time" required>
+                  <option value="8:00 AM">8:00 AM</option>
+                  <option value="8:30 AM">8:30 AM</option>
+                  <option value="9:00 AM">9:00 AM</option>
+                  <option value="9:30 AM">9:30 AM</option>
+                  <option value="10:00 AM">10:00 AM</option>
+                  <option value="10:30 AM">10:30 AM</option>
+                  <option value="11:00 AM">11:00 AM</option>
+                  <option value="11:30 AM">11:30 AM</option>
+                  <option value="12:00 PM">12:00 PM</option>
+                  <option value="12:30 PM">12:30 PM</option>
+                  <option value="1:00 PM">1:00 PM</option>
+                  <option value="1:30 PM">1:30 PM</option>
+                  <option value="2:00 PM">2:00 PM</option>
+                  <option value="2:30 PM">2:30 PM</option>
+                  <option value="3:00 PM">3:00 PM</option>
+                  <option value="3:30 PM">3:30 PM</option>
+                  <option value="4:00 PM">4:00 PM</option>
+                  <option value="4:30 PM">4:30 PM</option>
+                  <option value="5:00 PM">5:00 PM</option>
+                  <option value="5:30 PM">5:30 PM</option>
+                  <option value="6:00 PM">6:00 PM</option>
+                  <option value="6:30 PM">6:30 PM</option>
+                  <option value="7:00 PM" selected>7:00 PM</option>
+                  <option value="7:30 PM">7:30 PM</option>
+                  <option value="8:00 PM">8:00 PM</option>
+                  <option value="8:30 PM">8:30 PM</option>
+                  <option value="9:00 PM">9:00 PM</option>
+                  <option value="9:30 PM">9:30 PM</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="resGuests">Guests *</label>
+                <select id="resGuests" name="guests" required>
+                  <option value="1">1 guest</option>
+                  <option value="2" selected>2 guests</option>
+                  <option value="3">3 guests</option>
+                  <option value="4">4 guests</option>
+                  <option value="5">5 guests</option>
+                  <option value="6">6 guests</option>
+                  <option value="7">7 guests</option>
+                  <option value="8">8 guests</option>
+                  <option value="9">9 guests</option>
+                  <option value="10">10 guests</option>
+                  <option value="More than 10">More than 10</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="resOccasion">Occasion</label>
+                <select id="resOccasion" name="occasion">
+                  <option value="">No occasion</option>
+                  <option value="Birthday">Birthday</option>
+                  <option value="Anniversary">Anniversary</option>
+                  <option value="Business meal">Business meal</option>
+                  <option value="Family gathering">Family gathering</option>
+                  <option value="Other">Other</option>
+                </select>
+              </div>
+              <div class="field field--full">
+                <label for="resNotes">Notes</label>
+                <textarea id="resNotes" name="notes" rows="2" placeholder="Allergies, seating preference or anything else we should know"></textarea>
+              </div>
+            </div>
+
+            <button class="btn btn-gold btn-block" type="submit" data-method="whatsapp">Send request on WhatsApp <svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg></button>
+            <button class="btn-text" type="submit" data-method="email"><svg class="icon" aria-hidden="true"><use href="#i-mail"></use></svg>Or send your request by email</button>
+            <p class="form-note" id="formNote">This opens WhatsApp with your details. Your table is confirmed only when the restaurant replies.</p>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+          <noscript><p class="form-note">To request a table, please call <a href="tel:+971506523032">+971 50 652 3032</a> or email <a href="mailto:info@localhouserestaurant.com">info@localhouserestaurant.com</a>.</p></noscript>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit / Contact -->
+    <section class="section visit bg-pattern" id="visit" aria-labelledby="visit-title">
+      <div class="container">
+        <div class="section-head section-head--center">
+          <p class="eyebrow reveal">Find Us</p>
+          <h2 class="section-title reveal" id="visit-title" style="--delay:.06s">In the heart of <em>Old Dubai.</em></h2>
+          <p class="section-intro reveal" style="--delay:.12s">Find Local House at 51, Al Fahidi Historical Neighbourhood in Bur Dubai &mdash; where historic lanes, wind towers and Emirati hospitality meet.</p>
+        </div>
+
+        <div class="visit-grid">
+          <div class="map-frame reveal">
+            <iframe title="Google Map showing Local House Restaurant in Al Fahidi, Dubai" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3813.9517418929076!2d55.29764828339766!3d25.26323755507868!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e5f4338dd3d0e15%3A0xfe214f5a541088e6!2sLocal%20House%20Restaurant!5e0!3m2!1sen!2sae!4v1575997804551!5m2!1sen!2sae" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+
+          <div class="visit-info reveal" style="--delay:.12s">
+            <div class="info-block">
+              <span class="info-icon" aria-hidden="true"><svg class="icon"><use href="#i-pin"></use></svg></span>
+              <div>
+                <h3>Address</h3>
+                <p>51, Al Fahidi Historical Neighbourhood<br>Bur Dubai, Dubai<br>United Arab Emirates</p>
+              </div>
+            </div>
+            <div class="info-block">
+              <span class="info-icon" aria-hidden="true"><svg class="icon"><use href="#i-clock"></use></svg></span>
+              <div>
+                <h3>Opening Hours</h3>
+                <div class="hours-list">
+                  <p>Daily &middot; 8:00 AM &ndash; 11:00 PM <span class="hours-source">Restaurant website</span></p>
+                  <p>Daily &middot; 8:00 AM &ndash; 10:00 PM <span class="hours-source">Google listing</span></p>
+                </div>
+                <span class="info-note">Both published hours are shown. Please call ahead to confirm today&rsquo;s closing time.</span>
+              </div>
+            </div>
+            <div class="info-block">
+              <span class="info-icon" aria-hidden="true"><svg class="icon"><use href="#i-phone"></use></svg></span>
+              <div>
+                <h3>Call Us</h3>
+                <div class="info-lines">
+                  <a href="tel:+971506523032">+971 50 652 3032</a>
+                  <a href="tel:+971544711100">+971 54 471 1100</a>
+                </div>
+              </div>
+            </div>
+            <div class="info-block">
+              <span class="info-icon" aria-hidden="true"><svg class="icon"><use href="#i-mail"></use></svg></span>
+              <div>
+                <h3>Email</h3>
+                <div class="info-lines info-lines--wrap">
+                  <a href="mailto:info@localhouserestaurant.com">info@localhouserestaurant.com</a>
+                  <a href="mailto:localhouse369@gmail.com">localhouse369@gmail.com</a>
+                </div>
+              </div>
+            </div>
+            <div class="info-block info-block--last">
+              <span class="info-icon" aria-hidden="true"><svg class="icon"><use href="#i-instagram"></use></svg></span>
+              <div>
+                <h3>Follow Along</h3>
+                <div class="social-pills">
+                  <a href="https://www.instagram.com/localhousedxb/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg>@localhousedxb</a>
+                  <a href="https://www.facebook.com/LocalHouseDXB/" target="_blank" rel="noopener noreferrer"><svg class="icon" aria-hidden="true"><use href="#i-facebook"></use></svg>Local House DXB</a>
+                </div>
+              </div>
+            </div>
+            <div class="info-actions">
+              <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&amp;destination=25.2633045,55.2998863" target="_blank" rel="noopener noreferrer">Get directions <svg class="icon" aria-hidden="true"><use href="#i-arrow-up-right"></use></svg></a>
+              <a class="btn btn-outline-dark" href="tel:+971506523032">Call us <svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg></a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer bg-pattern" aria-label="Site footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand" aria-label="Local House Restaurant — back to top">
+          <svg class="brand-mark" viewBox="0 0 40 46" aria-hidden="true">
+            <path d="M20 2 35.5 8.8v14.7c0 9.6-6.2 16.7-15.5 21.5C10.7 40.2 4.5 33.1 4.5 23.5V8.8L20 2Z" fill="none" stroke="currentColor" stroke-width="1.2"/>
+            <rect x="13" y="15" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.1"/>
+            <rect x="13" y="15" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.1" transform="rotate(45 20 22)"/>
+            <circle cx="20" cy="22" r="2.2" fill="currentColor"/>
+          </svg>
+          <span class="brand-text"><span class="brand-name">Local House</span><span class="brand-sub">Restaurant &middot; Al Fahidi</span></span>
+        </a>
+        <p class="footer-about">A joyous eatery inspired by the spirit and culture of Emirati cuisine, in the historic heart of Al Fahidi, Dubai.</p>
+        <div class="footer-social">
+          <a href="https://www.instagram.com/localhousedxb/" target="_blank" rel="noopener noreferrer" aria-label="Local House Restaurant on Instagram"><svg class="icon" aria-hidden="true"><use href="#i-instagram"></use></svg></a>
+          <a href="https://www.facebook.com/LocalHouseDXB/" target="_blank" rel="noopener noreferrer" aria-label="Local House Restaurant on Facebook"><svg class="icon" aria-hidden="true"><use href="#i-facebook"></use></svg></a>
+          <a href="https://wa.me/971506523032" target="_blank" rel="noopener noreferrer" aria-label="Message Local House Restaurant on WhatsApp"><svg class="icon" aria-hidden="true"><use href="#i-whatsapp"></use></svg></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#story">Our Story</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#reviews">Reviews</a></li>
+          <li><a href="#reserve">Reservations</a></li>
+          <li><a href="#visit">Visit Us</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Visit</h3>
+        <address>51, Al Fahidi Historical Neighbourhood<br>Bur Dubai, Dubai<br>United Arab Emirates</address>
+        <p class="footer-hours"><strong>Open daily</strong><br>8:00 AM &ndash; 11:00 PM <small>Restaurant website</small><br>8:00 AM &ndash; 10:00 PM <small>Google listing</small></p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul class="footer-contact">
+          <li><a href="tel:+971506523032">+971 50 652 3032</a></li>
+          <li><a href="tel:+971544711100">+971 54 471 1100</a></li>
+          <li><a href="mailto:info@localhouserestaurant.com">info@localhouserestaurant.com</a></li>
+          <li><a href="mailto:localhouse369@gmail.com">localhouse369@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Local House Restaurant. All rights reserved.</p>
+      <p>Menu, prices and review excerpts are based on the restaurant&rsquo;s official website and public Google reviews.</p>
+    </div>
+  </footer>
+
+  <div class="mobile-cta" id="mobileCta" aria-hidden="true">
+    <a href="tel:+971506523032" class="mobile-cta-call"><svg class="icon" aria-hidden="true"><use href="#i-phone"></use></svg>Call us</a>
+    <a href="#reserve" class="mobile-cta-reserve">Reserve a table</a>
+  </div>
+
+  <button class="to-top" id="toTop" type="button" aria-label="Back to top">
+    <svg class="icon" aria-hidden="true"><use href="#i-arrow-up"></use></svg>
+  </button>
+
+  <!-- Gallery lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Gallery image viewer" hidden>
+    <div class="lightbox-backdrop" data-lightbox-close></div>
+    <button class="lightbox-btn lightbox-close" id="lightboxClose" type="button" aria-label="Close gallery"><svg class="icon" aria-hidden="true"><use href="#i-close"></use></svg></button>
+    <button class="lightbox-btn lightbox-prev" id="lightboxPrev" type="button" aria-label="Previous image"><svg class="icon" aria-hidden="true"><use href="#i-chevron-left"></use></svg></button>
+    <figure class="lightbox-figure">
+      <img id="lightboxImg" alt="">
+      <figcaption class="lightbox-caption">
+        <div><span class="lightbox-tag" id="lightboxTag"></span><h3 id="lightboxTitle"></h3></div>
+        <span class="lightbox-count" id="lightboxCount"></span>
+      </figcaption>
+    </figure>
+    <button class="lightbox-btn lightbox-next" id="lightboxNext" type="button" aria-label="Next image"><svg class="icon" aria-hidden="true"><use href="#i-chevron-right"></use></svg></button>
+  </div>
+
+  <script src="assets/js/main.js" defer></script>
+</body>
+</html>
